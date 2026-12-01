@@ -115,7 +115,7 @@
   },
   "10661": {
     "baseCost": 0,
-    "groupId": "1066",
+    "groupId": "10066",
     "iconId": "20013",
     "order": 10
   },
@@ -8549,49 +8549,49 @@
   },
   "100101111": {
     "baseCost": 0,
-    "groupId": "20135",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 20800
   },
   "100101211": {
     "baseCost": 0,
-    "groupId": "20051",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2250
   },
   "100102111": {
     "baseCost": 0,
-    "groupId": "20059",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2400
   },
   "100102211": {
     "baseCost": 0,
-    "groupId": "20046",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2150
   },
   "100103111": {
     "baseCost": 0,
-    "groupId": "20121",
+    "groupId": "90311",
     "iconId": "20016",
     "order": 20520
   },
   "100103211": {
     "baseCost": 0,
-    "groupId": "20206",
+    "groupId": "90321",
     "iconId": "2010016",
     "order": 21560
   },
   "100201111": {
     "baseCost": 0,
-    "groupId": "20043",
+    "groupId": "90111",
     "iconId": "20066",
     "order": 2080
   },
   "100201211": {
     "baseCost": 0,
-    "groupId": "20055",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2320
   },
@@ -8615,25 +8615,25 @@
   },
   "100301111": {
     "baseCost": 0,
-    "groupId": "20133",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 20760
   },
   "100301211": {
     "baseCost": 0,
-    "groupId": "20113",
+    "groupId": "90121",
     "iconId": "20056",
     "order": 20360
   },
   "100302111": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 2360
   },
   "100302211": {
     "baseCost": 0,
-    "groupId": "20114",
+    "groupId": "90221",
     "iconId": "20026",
     "order": 20380
   },
@@ -8657,13 +8657,13 @@
   },
   "100401111": {
     "baseCost": 0,
-    "groupId": "20105",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20190
   },
   "100401211": {
     "baseCost": 0,
-    "groupId": "20106",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20210
   },
@@ -8675,7 +8675,7 @@
   },
   "100402111": {
     "baseCost": 0,
-    "groupId": "20128",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 20660
   },
@@ -8687,7 +8687,7 @@
   },
   "100402211": {
     "baseCost": 0,
-    "groupId": "20068",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2580
   },
@@ -8705,13 +8705,13 @@
   },
   "100501111": {
     "baseCost": 0,
-    "groupId": "20107",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20230
   },
   "100501211": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2360
   },
@@ -8723,7 +8723,7 @@
   },
   "100502111": {
     "baseCost": 0,
-    "groupId": "20077",
+    "groupId": "90211",
     "iconId": "30056",
     "order": 2755
   },
@@ -8735,13 +8735,13 @@
   },
   "100502211": {
     "baseCost": 0,
-    "groupId": "20058",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2380
   },
   "100601111": {
     "baseCost": 0,
-    "groupId": "20135",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 20800
   },
@@ -8753,19 +8753,19 @@
   },
   "100601211": {
     "baseCost": 0,
-    "groupId": "20034",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 1920
   },
   "100602111": {
     "baseCost": 0,
-    "groupId": "20135",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 20800
   },
   "100602211": {
     "baseCost": 0,
-    "groupId": "20075",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2720
   },
@@ -8789,25 +8789,25 @@
   },
   "100701111": {
     "baseCost": 0,
-    "groupId": "20147",
+    "groupId": "90111",
     "iconId": "20096",
     "order": 21040
   },
   "100701211": {
     "baseCost": 0,
-    "groupId": "20148",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 21060
   },
   "100702111": {
     "baseCost": 0,
-    "groupId": "20075",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2720
   },
   "100702211": {
     "baseCost": 0,
-    "groupId": "20210",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 21630
   },
@@ -8831,43 +8831,43 @@
   },
   "100801111": {
     "baseCost": 0,
-    "groupId": "20038",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2020
   },
   "100801211": {
     "baseCost": 0,
-    "groupId": "20070",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2620
   },
   "100802111": {
     "baseCost": 0,
-    "groupId": "20049",
+    "groupId": "90211",
     "iconId": "20046",
     "order": 2210
   },
   "100802211": {
     "baseCost": 0,
-    "groupId": "20245",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 22140
   },
   "100901111": {
     "baseCost": 0,
-    "groupId": "20072",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2660
   },
   "100901211": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2360
   },
   "100902111": {
     "baseCost": 0,
-    "groupId": "20128",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 20660
   },
@@ -8879,13 +8879,13 @@
   },
   "100902211": {
     "baseCost": 0,
-    "groupId": "20246",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 22160
   },
   "101001111": {
     "baseCost": 0,
-    "groupId": "20105",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20190,
     "score": 633,
@@ -8897,7 +8897,7 @@
   },
   "101001211": {
     "baseCost": 0,
-    "groupId": "20068",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2580,
     "score": 633,
@@ -8909,7 +8909,7 @@
   },
   "101002111": {
     "baseCost": 0,
-    "groupId": "20068",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2580,
     "score": 633,
@@ -8921,7 +8921,7 @@
   },
   "101002211": {
     "baseCost": 0,
-    "groupId": "20190",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 21440,
     "score": 633,
@@ -8960,25 +8960,25 @@
   },
   "101101111": {
     "baseCost": 0,
-    "groupId": "20115",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20400
   },
   "101101211": {
     "baseCost": 0,
-    "groupId": "20060",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2420
   },
   "101102111": {
     "baseCost": 0,
-    "groupId": "20074",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 2700
   },
   "101102211": {
     "baseCost": 0,
-    "groupId": "20142",
+    "groupId": "90221",
     "iconId": "20026",
     "order": 20940
   },
@@ -8996,7 +8996,7 @@
   },
   "101201111": {
     "baseCost": 0,
-    "groupId": "20073",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2680
   },
@@ -9008,7 +9008,7 @@
   },
   "101201211": {
     "baseCost": 0,
-    "groupId": "20063",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2480
   },
@@ -9032,55 +9032,55 @@
   },
   "101301111": {
     "baseCost": 0,
-    "groupId": "20119",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20480
   },
   "101301211": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2340
   },
   "101302111": {
     "baseCost": 0,
-    "groupId": "20074",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 2700
   },
   "101302211": {
     "baseCost": 0,
-    "groupId": "20036",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 1980
   },
   "101303111": {
     "baseCost": 0,
-    "groupId": "20201",
+    "groupId": "90311",
     "iconId": "20016",
     "order": 21480
   },
   "101303211": {
     "baseCost": 0,
-    "groupId": "20219",
+    "groupId": "90321",
     "iconId": "20026",
     "order": 21760
   },
   "101401111": {
     "baseCost": 0,
-    "groupId": "20112",
+    "groupId": "90111",
     "iconId": "20096",
     "order": 20340
   },
   "101401211": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2340
   },
   "101402111": {
     "baseCost": 0,
-    "groupId": "20070",
+    "groupId": "90211",
     "iconId": "20046",
     "order": 2620
   },
@@ -9092,25 +9092,25 @@
   },
   "101402211": {
     "baseCost": 0,
-    "groupId": "20061",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2440
   },
   "101501111": {
     "baseCost": 0,
-    "groupId": "20058",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2380
   },
   "101501211": {
     "baseCost": 0,
-    "groupId": "20072",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2660
   },
   "101502111": {
     "baseCost": 0,
-    "groupId": "20035",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 1950
   },
@@ -9122,37 +9122,37 @@
   },
   "101502211": {
     "baseCost": 0,
-    "groupId": "20201",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 21480
   },
   "101601111": {
     "baseCost": 0,
-    "groupId": "20036",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 1980
   },
   "101601211": {
     "baseCost": 0,
-    "groupId": "20051",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2250
   },
   "101602111": {
     "baseCost": 0,
-    "groupId": "20247",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 22180
   },
   "101602211": {
     "baseCost": 0,
-    "groupId": "20248",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 22200
   },
   "101701111": {
     "baseCost": 0,
-    "groupId": "20115",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20400
   },
@@ -9164,43 +9164,43 @@
   },
   "101701211": {
     "baseCost": 0,
-    "groupId": "20033",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 1890
   },
   "101702111": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 2340
   },
   "101702211": {
     "baseCost": 0,
-    "groupId": "20019",
+    "groupId": "90221",
     "iconId": "10016",
     "order": 1565
   },
   "101801111": {
     "baseCost": 0,
-    "groupId": "20137",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20840
   },
   "101801211": {
     "baseCost": 0,
-    "groupId": "20050",
+    "groupId": "90121",
     "iconId": "20056",
     "order": 2230
   },
   "101802111": {
     "baseCost": 0,
-    "groupId": "20107",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20230
   },
   "101802211": {
     "baseCost": 0,
-    "groupId": "20034",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 1920
   },
@@ -9212,13 +9212,13 @@
   },
   "101901111": {
     "baseCost": 0,
-    "groupId": "20159",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21260
   },
   "101901211": {
     "baseCost": 0,
-    "groupId": "20168",
+    "groupId": "90121",
     "iconId": "20056",
     "order": 21380
   },
@@ -9230,7 +9230,7 @@
   },
   "101902111": {
     "baseCost": 0,
-    "groupId": "20046",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2150
   },
@@ -9242,13 +9242,13 @@
   },
   "101902211": {
     "baseCost": 0,
-    "groupId": "20227",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 21800
   },
   "102001111": {
     "baseCost": 0,
-    "groupId": "20119",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20480
   },
@@ -9260,13 +9260,13 @@
   },
   "102001211": {
     "baseCost": 0,
-    "groupId": "20054",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2300
   },
   "102002111": {
     "baseCost": 0,
-    "groupId": "20054",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2300
   },
@@ -9278,13 +9278,13 @@
   },
   "102002211": {
     "baseCost": 0,
-    "groupId": "20127",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 20640
   },
   "102101111": {
     "baseCost": 0,
-    "groupId": "20059",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2400
   },
@@ -9296,19 +9296,19 @@
   },
   "102101211": {
     "baseCost": 0,
-    "groupId": "20161",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21290
   },
   "102102111": {
     "baseCost": 0,
-    "groupId": "20072",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2660
   },
   "102102211": {
     "baseCost": 0,
-    "groupId": "20046",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2150
   },
@@ -9320,7 +9320,7 @@
   },
   "102201111": {
     "baseCost": 0,
-    "groupId": "20058",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2380
   },
@@ -9332,19 +9332,19 @@
   },
   "102201211": {
     "baseCost": 0,
-    "groupId": "20134",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 20780
   },
   "102202111": {
     "baseCost": 0,
-    "groupId": "20105",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20190
   },
   "102202211": {
     "baseCost": 0,
-    "groupId": "20190",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 21440
   },
@@ -9356,25 +9356,25 @@
   },
   "102301111": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2340
   },
   "102301211": {
     "baseCost": 0,
-    "groupId": "20074",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2700
   },
   "102302111": {
     "baseCost": 0,
-    "groupId": "20120",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 20500
   },
   "102302211": {
     "baseCost": 0,
-    "groupId": "20051",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2250
   },
@@ -9392,25 +9392,25 @@
   },
   "102401111": {
     "baseCost": 0,
-    "groupId": "20038",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2020
   },
   "102401211": {
     "baseCost": 0,
-    "groupId": "20049",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2210
   },
   "102402111": {
     "baseCost": 0,
-    "groupId": "20116",
+    "groupId": "90211",
     "iconId": "30056",
     "order": 20420
   },
   "102402211": {
     "baseCost": 0,
-    "groupId": "20035",
+    "groupId": "90221",
     "iconId": "20026",
     "order": 1950
   },
@@ -9428,13 +9428,13 @@
   },
   "102501111": {
     "baseCost": 0,
-    "groupId": "20142",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 20940
   },
   "102501211": {
     "baseCost": 0,
-    "groupId": "20122",
+    "groupId": "90121",
     "iconId": "30056",
     "order": 20540
   },
@@ -9452,19 +9452,19 @@
   },
   "102601111": {
     "baseCost": 0,
-    "groupId": "20053",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2280
   },
   "102601211": {
     "baseCost": 0,
-    "groupId": "20071",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2640
   },
   "102602111": {
     "baseCost": 0,
-    "groupId": "20054",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2300
   },
@@ -9476,31 +9476,31 @@
   },
   "102602211": {
     "baseCost": 0,
-    "groupId": "20043",
+    "groupId": "90221",
     "iconId": "20066",
     "order": 2080
   },
   "102701111": {
     "baseCost": 0,
-    "groupId": "20072",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2660
   },
   "102701211": {
     "baseCost": 0,
-    "groupId": "20061",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2440
   },
   "102702111": {
     "baseCost": 0,
-    "groupId": "20134",
+    "groupId": "90211",
     "iconId": "20046",
     "order": 20780
   },
   "102702211": {
     "baseCost": 0,
-    "groupId": "20217",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 21740
   },
@@ -9512,13 +9512,13 @@
   },
   "102801111": {
     "baseCost": 0,
-    "groupId": "20100",
+    "groupId": "90111",
     "iconId": "20056",
     "order": 20090
   },
   "102801211": {
     "baseCost": 0,
-    "groupId": "20135",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 20800
   },
@@ -9542,13 +9542,13 @@
   },
   "102901111": {
     "baseCost": 0,
-    "groupId": "20049",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2210
   },
   "102901211": {
     "baseCost": 0,
-    "groupId": "20134",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 20780
   },
@@ -9578,25 +9578,25 @@
   },
   "103001111": {
     "baseCost": 0,
-    "groupId": "20134",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 20780
   },
   "103001211": {
     "baseCost": 0,
-    "groupId": "20074",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2700
   },
   "103002111": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90211",
     "iconId": "20026",
     "order": 2340
   },
   "103002211": {
     "baseCost": 0,
-    "groupId": "20077",
+    "groupId": "90221",
     "iconId": "30056",
     "order": 2755
   },
@@ -9614,25 +9614,25 @@
   },
   "103101111": {
     "baseCost": 0,
-    "groupId": "20128",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 20660
   },
   "103101211": {
     "baseCost": 0,
-    "groupId": "20213",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21690
   },
   "103102111": {
     "baseCost": 0,
-    "groupId": "20043",
+    "groupId": "90211",
     "iconId": "20066",
     "order": 2080
   },
   "103102211": {
     "baseCost": 0,
-    "groupId": "20125",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 20595
   },
@@ -9650,13 +9650,13 @@
   },
   "103201111": {
     "baseCost": 0,
-    "groupId": "20115",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20400
   },
   "103201211": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2360
   },
@@ -9686,13 +9686,13 @@
   },
   "103301111": {
     "baseCost": 0,
-    "groupId": "20149",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 21080
   },
   "103301211": {
     "baseCost": 0,
-    "groupId": "20063",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2480
   },
@@ -9710,13 +9710,13 @@
   },
   "103401111": {
     "baseCost": 0,
-    "groupId": "20161",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21290
   },
   "103401211": {
     "baseCost": 0,
-    "groupId": "20200",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 21460
   },
@@ -9728,13 +9728,13 @@
   },
   "103402111": {
     "baseCost": 0,
-    "groupId": "20075",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2720
   },
   "103402211": {
     "baseCost": 0,
-    "groupId": "20064",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 2500
   },
@@ -9746,25 +9746,25 @@
   },
   "103501111": {
     "baseCost": 0,
-    "groupId": "20140",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 20900
   },
   "103501211": {
     "baseCost": 0,
-    "groupId": "20059",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2400
   },
   "103502111": {
     "baseCost": 0,
-    "groupId": "20141",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20920
   },
   "103502211": {
     "baseCost": 0,
-    "groupId": "20170",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 21420
   },
@@ -9782,13 +9782,13 @@
   },
   "103601111": {
     "baseCost": 0,
-    "groupId": "20210",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21630
   },
   "103601211": {
     "baseCost": 0,
-    "groupId": "20145",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20995
   },
@@ -9812,19 +9812,19 @@
   },
   "103701111": {
     "baseCost": 0,
-    "groupId": "20050",
+    "groupId": "90111",
     "iconId": "20056",
     "order": 2230
   },
   "103701211": {
     "baseCost": 0,
-    "groupId": "20051",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2250
   },
   "103702111": {
     "baseCost": 0,
-    "groupId": "20115",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20400
   },
@@ -9836,7 +9836,7 @@
   },
   "103702211": {
     "baseCost": 0,
-    "groupId": "20110",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 20290
   },
@@ -9854,19 +9854,19 @@
   },
   "103801111": {
     "baseCost": 0,
-    "groupId": "20137",
+    "groupId": "90111",
     "iconId": "30076",
     "order": 20840
   },
   "103801211": {
     "baseCost": 0,
-    "groupId": "20101",
+    "groupId": "90121",
     "iconId": "30016",
     "order": 20110
   },
   "103802111": {
     "baseCost": 0,
-    "groupId": "20101",
+    "groupId": "90211",
     "iconId": "30016",
     "order": 20110
   },
@@ -9878,19 +9878,19 @@
   },
   "103802211": {
     "baseCost": 0,
-    "groupId": "20065",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 2520
   },
   "103901111": {
     "baseCost": 0,
-    "groupId": "20049",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2210
   },
   "103901211": {
     "baseCost": 0,
-    "groupId": "20061",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2440
   },
@@ -9914,13 +9914,13 @@
   },
   "104001111": {
     "baseCost": 0,
-    "groupId": "20069",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2600
   },
   "104001211": {
     "baseCost": 0,
-    "groupId": "20060",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2420
   },
@@ -9932,13 +9932,13 @@
   },
   "104002111": {
     "baseCost": 0,
-    "groupId": "20109",
+    "groupId": "90211",
     "iconId": "30026",
     "order": 20270
   },
   "104002211": {
     "baseCost": 0,
-    "groupId": "20169",
+    "groupId": "90221",
     "iconId": "20026",
     "order": 21400
   },
@@ -9956,13 +9956,13 @@
   },
   "104101111": {
     "baseCost": 0,
-    "groupId": "20065",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2520
   },
   "104101211": {
     "baseCost": 0,
-    "groupId": "20098",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20050
   },
@@ -9980,13 +9980,13 @@
   },
   "104201111": {
     "baseCost": 0,
-    "groupId": "20096",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20005
   },
   "104201211": {
     "baseCost": 0,
-    "groupId": "20107",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20230
   },
@@ -10004,13 +10004,13 @@
   },
   "104301111": {
     "baseCost": 0,
-    "groupId": "20228",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21820
   },
   "104301211": {
     "baseCost": 0,
-    "groupId": "20234",
+    "groupId": "90121",
     "iconId": "10016",
     "order": 21940
   },
@@ -10022,13 +10022,13 @@
   },
   "104401111": {
     "baseCost": 0,
-    "groupId": "20148",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 21060
   },
   "104401211": {
     "baseCost": 0,
-    "groupId": "20151",
+    "groupId": "90121",
     "iconId": "30016",
     "order": 21120
   },
@@ -10058,25 +10058,25 @@
   },
   "104501111": {
     "baseCost": 0,
-    "groupId": "20137",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20840
   },
   "104501211": {
     "baseCost": 0,
-    "groupId": "20035",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 1950
   },
   "104502111": {
     "baseCost": 0,
-    "groupId": "20033",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 1890
   },
   "104502211": {
     "baseCost": 0,
-    "groupId": "20116",
+    "groupId": "90221",
     "iconId": "30056",
     "order": 20420
   },
@@ -10094,7 +10094,7 @@
   },
   "104601111": {
     "baseCost": 0,
-    "groupId": "20045",
+    "groupId": "90111",
     "iconId": "20056",
     "order": 2130
   },
@@ -10106,13 +10106,13 @@
   },
   "104601211": {
     "baseCost": 0,
-    "groupId": "20167",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21360
   },
   "104602111": {
     "baseCost": 0,
-    "groupId": "20167",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 21360
   },
@@ -10124,7 +10124,7 @@
   },
   "104602211": {
     "baseCost": 0,
-    "groupId": "20231",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 21880
   },
@@ -10142,7 +10142,7 @@
   },
   "104701111": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2360
   },
@@ -10154,7 +10154,7 @@
   },
   "104701211": {
     "baseCost": 0,
-    "groupId": "20111",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20315
   },
@@ -10172,13 +10172,13 @@
   },
   "104801111": {
     "baseCost": 0,
-    "groupId": "20060",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2420
   },
   "104801211": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2360
   },
@@ -10214,13 +10214,13 @@
   },
   "104901111": {
     "baseCost": 0,
-    "groupId": "20203",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21520
   },
   "104901211": {
     "baseCost": 0,
-    "groupId": "20244",
+    "groupId": "90121",
     "iconId": "10016",
     "order": 22135
   },
@@ -10238,25 +10238,25 @@
   },
   "105001111": {
     "baseCost": 0,
-    "groupId": "20062",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2460
   },
   "105001211": {
     "baseCost": 0,
-    "groupId": "20064",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2500
   },
   "105002111": {
     "baseCost": 0,
-    "groupId": "20238",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 22020
   },
   "105002211": {
     "baseCost": 0,
-    "groupId": "20208",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 21590
   },
@@ -10274,7 +10274,7 @@
   },
   "105101111": {
     "baseCost": 0,
-    "groupId": "20036",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 1980
   },
@@ -10286,7 +10286,7 @@
   },
   "105101211": {
     "baseCost": 0,
-    "groupId": "20134",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 20780
   },
@@ -10310,19 +10310,19 @@
   },
   "105201111": {
     "baseCost": 0,
-    "groupId": "20044",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2110
   },
   "105201211": {
     "baseCost": 0,
-    "groupId": "20047",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2170
   },
   "105202111": {
     "baseCost": 0,
-    "groupId": "20045",
+    "groupId": "90211",
     "iconId": "20056",
     "order": 2130
   },
@@ -10334,13 +10334,13 @@
   },
   "105202211": {
     "baseCost": 0,
-    "groupId": "20140",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 20900
   },
   "105301111": {
     "baseCost": 0,
-    "groupId": "20061",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2440
   },
@@ -10352,7 +10352,7 @@
   },
   "105301211": {
     "baseCost": 0,
-    "groupId": "20211",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21650
   },
@@ -10412,19 +10412,19 @@
   },
   "105601111": {
     "baseCost": 0,
-    "groupId": "20123",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20560
   },
   "105601211": {
     "baseCost": 0,
-    "groupId": "20156",
+    "groupId": "90121",
     "iconId": "10066",
     "order": 21220
   },
   "105602111": {
     "baseCost": 0,
-    "groupId": "20121",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20520
   },
@@ -10436,19 +10436,19 @@
   },
   "105602211": {
     "baseCost": 0,
-    "groupId": "20075",
+    "groupId": "90221",
     "iconId": "20016",
     "order": 2720
   },
   "105701111": {
     "baseCost": 0,
-    "groupId": "20252",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 22260
   },
   "105701211": {
     "baseCost": 0,
-    "groupId": "20064",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2500
   },
@@ -10479,19 +10479,19 @@
   },
   "105801111": {
     "baseCost": 0,
-    "groupId": "20058",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2380
   },
   "105801211": {
     "baseCost": 0,
-    "groupId": "20047",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 2170
   },
   "105802111": {
     "baseCost": 0,
-    "groupId": "20190",
+    "groupId": "90211",
     "iconId": "20046",
     "order": 21440
   },
@@ -10503,13 +10503,13 @@
   },
   "105802211": {
     "baseCost": 0,
-    "groupId": "20035",
+    "groupId": "90221",
     "iconId": "20026",
     "order": 1950
   },
   "105901111": {
     "baseCost": 0,
-    "groupId": "20144",
+    "groupId": "90111",
     "iconId": "30056",
     "order": 20980
   },
@@ -10521,13 +10521,13 @@
   },
   "105901211": {
     "baseCost": 0,
-    "groupId": "20006",
+    "groupId": "90121",
     "iconId": "10026",
     "order": 1145
   },
   "105902111": {
     "baseCost": 0,
-    "groupId": "20212",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 21670
   },
@@ -10539,31 +10539,31 @@
   },
   "105902211": {
     "baseCost": 0,
-    "groupId": "20208",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 21590
   },
   "106001111": {
     "baseCost": 0,
-    "groupId": "20116",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 20420
   },
   "106001211": {
     "baseCost": 0,
-    "groupId": "20144",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20980
   },
   "106002111": {
     "baseCost": 0,
-    "groupId": "20115",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 20400
   },
   "106002211": {
     "baseCost": 0,
-    "groupId": "20049",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 2210
   },
@@ -10587,25 +10587,25 @@
   },
   "106101111": {
     "baseCost": 0,
-    "groupId": "20067",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2560
   },
   "106101211": {
     "baseCost": 0,
-    "groupId": "20143",
+    "groupId": "90121",
     "iconId": "20096",
     "order": 20960
   },
   "106102111": {
     "baseCost": 0,
-    "groupId": "20061",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2440
   },
   "106102211": {
     "baseCost": 0,
-    "groupId": "20017",
+    "groupId": "90221",
     "iconId": "10016",
     "order": 1505
   },
@@ -10629,13 +10629,13 @@
   },
   "106201111": {
     "baseCost": 0,
-    "groupId": "20048",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2190
   },
   "106201211": {
     "baseCost": 0,
-    "groupId": "20121",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20520
   },
@@ -10683,13 +10683,13 @@
   },
   "106401111": {
     "baseCost": 0,
-    "groupId": "20166",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21345
   },
   "106401211": {
     "baseCost": 0,
-    "groupId": "20119",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20480
   },
@@ -10713,13 +10713,13 @@
   },
   "106501111": {
     "baseCost": 0,
-    "groupId": "20105",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20190
   },
   "106501211": {
     "baseCost": 0,
-    "groupId": "20250",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 22240
   },
@@ -10737,19 +10737,19 @@
   },
   "106601111": {
     "baseCost": 0,
-    "groupId": "20239",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 22040
   },
   "106601211": {
     "baseCost": 0,
-    "groupId": "20053",
+    "groupId": "90121",
     "iconId": "20046",
     "order": 2280
   },
   "106701111": {
     "baseCost": 0,
-    "groupId": "20169",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 21400
   },
@@ -10761,19 +10761,19 @@
   },
   "106701211": {
     "baseCost": 0,
-    "groupId": "20001",
+    "groupId": "90121",
     "iconId": "10016",
     "order": 1000
   },
   "106702111": {
     "baseCost": 0,
-    "groupId": "20242",
+    "groupId": "90211",
     "iconId": "20046",
     "order": 22100
   },
   "106702211": {
     "baseCost": 0,
-    "groupId": "20122",
+    "groupId": "90221",
     "iconId": "30056",
     "order": 20540
   },
@@ -10791,13 +10791,13 @@
   },
   "106801111": {
     "baseCost": 0,
-    "groupId": "20053",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2280
   },
   "106801211": {
     "baseCost": 0,
-    "groupId": "20117",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 20435
   },
@@ -10814,13 +10814,13 @@
   },
   "106802111": {
     "baseCost": 0,
-    "groupId": "20054",
+    "groupId": "90211",
     "iconId": "20016",
     "order": 2300
   },
   "106802211": {
     "baseCost": 0,
-    "groupId": "20053",
+    "groupId": "90221",
     "iconId": "20046",
     "order": 2280
   },
@@ -10838,7 +10838,7 @@
   },
   "106901111": {
     "baseCost": 0,
-    "groupId": "20058",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2380
   },
@@ -10850,7 +10850,7 @@
   },
   "106901211": {
     "baseCost": 0,
-    "groupId": "20017",
+    "groupId": "90121",
     "iconId": "10016",
     "order": 1505
   },
@@ -10898,13 +10898,13 @@
   },
   "107101111": {
     "baseCost": 0,
-    "groupId": "20057",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2360
   },
   "107101211": {
     "baseCost": 0,
-    "groupId": "20170",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21420
   },
@@ -10928,13 +10928,13 @@
   },
   "107201111": {
     "baseCost": 0,
-    "groupId": "20046",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 2150
   },
   "107201211": {
     "baseCost": 0,
-    "groupId": "20073",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 2680
   },
@@ -10970,13 +10970,13 @@
   },
   "107401111": {
     "baseCost": 0,
-    "groupId": "20047",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2170
   },
   "107401211": {
     "baseCost": 0,
-    "groupId": "20207",
+    "groupId": "90121",
     "iconId": "20026",
     "order": 21570
   },
@@ -11042,13 +11042,13 @@
   },
   "107801111": {
     "baseCost": 0,
-    "groupId": "20105",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20190
   },
   "107801211": {
     "baseCost": 0,
-    "groupId": "20241",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 22080
   },
@@ -11234,13 +11234,13 @@
   },
   "108701111": {
     "baseCost": 0,
-    "groupId": "20053",
+    "groupId": "90111",
     "iconId": "20046",
     "order": 2280
   },
   "108701211": {
     "baseCost": 0,
-    "groupId": "20204",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21540
   },
@@ -11444,13 +11444,13 @@
   },
   "109801111": {
     "baseCost": 0,
-    "groupId": "20226",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 21780
   },
   "109801211": {
     "baseCost": 0,
-    "groupId": "20233",
+    "groupId": "90121",
     "iconId": "10016",
     "order": 21920
   },
@@ -11468,13 +11468,13 @@
   },
   "109901111": {
     "baseCost": 0,
-    "groupId": "20056",
+    "groupId": "90111",
     "iconId": "20026",
     "order": 2340
   },
   "109901211": {
     "baseCost": 0,
-    "groupId": "20167",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21360
   },
@@ -11498,7 +11498,7 @@
   },
   "110001111": {
     "baseCost": 0,
-    "groupId": "20107",
+    "groupId": "90111",
     "iconId": "20016",
     "order": 20230
   },
@@ -11510,7 +11510,7 @@
   },
   "110001211": {
     "baseCost": 0,
-    "groupId": "20230",
+    "groupId": "90121",
     "iconId": "20016",
     "order": 21860
   },
