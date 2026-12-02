@@ -660,7 +660,7 @@ function App() {
   }, []);
 
   // Notification banner — set NOTIFICATION_ID to show, or '' to hide
-  const NOTIFICATION_ID = 'retired-2026-11b';
+  const NOTIFICATION_ID = 'retired-2026-12';
 
   const [showNotification, setShowNotification] = useState(
     () => NOTIFICATION_ID !== '' && savedPrefs.current.notificationDismissed !== NOTIFICATION_ID,
@@ -1240,7 +1240,7 @@ function App() {
           >
             {showNotification && (
               <NotificationBanner onDismiss={dismissNotification}>
-                Moomoolator is retired.<span class="v2-notification-long"> Last updated Nov 2026.</span> <a href="/retired/">More</a>.
+                Moomoolator is retired.<span class="v2-notification-long"> Game data still gets updates.</span> <a href="/retired/">More</a>.
               </NotificationBanner>
             )}
 

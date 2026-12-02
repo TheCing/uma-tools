@@ -437,9 +437,11 @@
 			{
 				"baseDuration": 130000,
 				"condition": "distance_rate>=34&distance_rate<=36&order==1&bashin_diff_behind>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -449,9 +451,11 @@
 			{
 				"baseDuration": 5000000,
 				"condition": "phase==3&is_activate_other_skill_detail==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -500,
+						"scaling": 1,
 						"target": 1,
 						"type": 21
 					}
@@ -459,7 +463,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 3
+		"rarity": 3,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 0
 	},
 	"100011": {
 		"alternatives": [
@@ -1620,14 +1628,17 @@
 			{
 				"baseDuration": 50000,
 				"condition": "compete_fight_count>0&ground_type==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -1637,9 +1648,11 @@
 			{
 				"baseDuration": 50000,
 				"condition": "compete_fight_count>0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -1647,7 +1660,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 5
+		"rarity": 5,
+		"tags": [
+			401,
+			403
+		],
+		"wisdomCheck": 0
 	},
 	"100441": {
 		"alternatives": [
@@ -2001,9 +2019,11 @@
 			{
 				"baseDuration": 60000,
 				"condition": "distance_type==3&phase_laterhalf_random==1&order_rate>50@distance_type==4&phase_laterhalf_random==1&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 2500,
+						"scaling": 19,
 						"target": 1,
 						"type": 27
 					}
@@ -2013,9 +2033,11 @@
 			{
 				"baseDuration": 60000,
 				"condition": "distance_type==1&phase_laterhalf_random==1&order_rate>50@distance_type==2&phase_laterhalf_random==1&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -2023,7 +2045,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 5
+		"rarity": 5,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 0
 	},
 	"100581": {
 		"alternatives": [
@@ -2243,9 +2269,11 @@
 			{
 				"baseDuration": 130000,
 				"condition": "distance_rate>=34&distance_rate<=36&order==1&bashin_diff_behind>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -2255,9 +2283,11 @@
 			{
 				"baseDuration": 5000000,
 				"condition": "phase==3&is_activate_other_skill_detail==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -500,
+						"scaling": 1,
 						"target": 1,
 						"type": 21
 					}
@@ -2265,7 +2295,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 4
+		"rarity": 4,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 0
 	},
 	"100671": {
 		"alternatives": [
@@ -18300,9 +18334,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&corner_random==3&order_rate>=50@distance_type==4&corner_random==3&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -18310,16 +18346,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			203,
+			204,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"202522": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&corner_random==3&order_rate>=50@distance_type==4&corner_random==3&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -18327,16 +18371,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			203,
+			204,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"202531": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&phase_random==1@distance_type==3&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -18344,16 +18396,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			202,
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"202532": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&phase_random==1@distance_type==3&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -18361,21 +18422,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			202,
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"202551": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_rate_after_random==50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -18383,21 +18454,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"202552": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_rate_after_random==50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					},
 					{
 						"modifier": 35,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -18405,7 +18484,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"202562": {
 		"alternatives": [
@@ -19595,7 +19679,38 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			302,
+			401,
+			805
+		],
+		"wisdomCheck": 1
+	},
+	"210262": {
+		"alternatives": [
+			{
+				"baseDuration": 18000,
+				"condition": "phase==1&blocked_side_continuetime>=2",
+				"durationScaling": 1,
+				"effects": [
+					{
+						"modifier": 1800,
+						"scaling": 2,
+						"target": 1,
+						"type": 27
+					}
+				],
+				"precondition": ""
+			}
+		],
+		"rarity": 1,
+		"tags": [
+			302,
+			401,
+			805
+		],
+		"wisdomCheck": 1
 	},
 	"210271": {
 		"alternatives": [
@@ -19612,7 +19727,38 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			301,
+			403,
+			805
+		],
+		"wisdomCheck": 1
+	},
+	"210272": {
+		"alternatives": [
+			{
+				"baseDuration": 15000,
+				"condition": "phase_firsthalf_random==0",
+				"durationScaling": 1,
+				"effects": [
+					{
+						"modifier": 2400,
+						"scaling": 2,
+						"target": 1,
+						"type": 31
+					}
+				],
+				"precondition": ""
+			}
+		],
+		"rarity": 1,
+		"tags": [
+			301,
+			403,
+			805
+		],
+		"wisdomCheck": 1
 	},
 	"210281": {
 		"alternatives": [
@@ -19629,7 +19775,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 2
+		"rarity": 2,
+		"tags": [
+			303,
+			401,
+			805
+		],
+		"wisdomCheck": 1
 	},
 	"210282": {
 		"alternatives": [
@@ -19646,7 +19798,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			303,
+			401,
+			805
+		],
+		"wisdomCheck": 1
 	},
 	"210291": {
 		"alternatives": [
@@ -21862,14 +22020,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "compete_fight_count>0&ground_type==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -21879,9 +22040,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "compete_fight_count>0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -21889,7 +22052,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"900441": {
 		"alternatives": [
@@ -22197,9 +22365,11 @@
 			{
 				"baseDuration": 36000,
 				"condition": "distance_type==3&phase_laterhalf_random==1&order_rate>50@distance_type==4&phase_laterhalf_random==1&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 500,
+						"scaling": 19,
 						"target": 1,
 						"type": 27
 					}
@@ -22209,9 +22379,11 @@
 			{
 				"baseDuration": 36000,
 				"condition": "distance_type==1&phase_laterhalf_random==1&order_rate>50@distance_type==2&phase_laterhalf_random==1&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -22219,7 +22391,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"900581": {
 		"alternatives": [
@@ -22439,9 +22615,11 @@
 			{
 				"baseDuration": 104000,
 				"condition": "distance_rate>=34&distance_rate<=36&order==1&bashin_diff_behind>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -22451,9 +22629,11 @@
 			{
 				"baseDuration": 5000000,
 				"condition": "phase==3&is_activate_other_skill_detail==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -500,
+						"scaling": 1,
 						"target": 1,
 						"type": 21
 					}
@@ -22461,7 +22641,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 1,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"900671": {
 		"alternatives": [
@@ -25941,14 +26125,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -25956,16 +26143,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100101211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "is_lastspurt==1&phase_firsthalf_random==3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -25973,16 +26169,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100102111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&phase_random==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -25990,16 +26193,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100102211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "phase==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26007,26 +26218,35 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100103111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase==2&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26034,16 +26254,26 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100103211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&is_finalcorner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26051,21 +26281,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100201111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "always==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 10
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -26073,21 +26312,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			403,
+			407
+		],
+		"wisdomCheck": 1
 	},
 	"100201211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&is_finalcorner_random==1&order==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -26095,7 +26343,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100202111": {
 		"alternatives": [
@@ -26153,14 +26407,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&is_move_lane==1@running_style==2&is_move_lane==2",
+				"durationScaling": 1,
 				"effects": [
 					{
-						"modifier": 4000,
+						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26168,26 +26425,36 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100301211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26195,21 +26462,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100302111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26217,21 +26494,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100302211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&is_move_lane==1&accumulatetime>=10@distance_type==3&is_move_lane==2&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26239,7 +26526,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100303111": {
 		"alternatives": [
@@ -26319,9 +26612,11 @@
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26329,16 +26624,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100401211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&distance_rate>=50&order==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26346,7 +26649,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100401221": {
 		"alternatives": [
@@ -26370,9 +26678,11 @@
 			{
 				"baseDuration": 0,
 				"condition": "running_style==1&slope==1&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26380,16 +26690,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100402211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26397,7 +26714,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			301,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100403111": {
 		"alternatives": [
@@ -26438,9 +26761,11 @@
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26448,21 +26773,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100501211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26470,7 +26803,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100501221": {
 		"alternatives": [
@@ -26499,14 +26839,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&order_rate<=50&temptation_opponent_count_behind>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -300,
+						"scaling": 1,
 						"target": 20,
 						"type": 9
 					},
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26514,7 +26857,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"100502121": {
 		"alternatives": [
@@ -26538,9 +26887,11 @@
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==2&is_finalcorner_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26548,16 +26899,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100601111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "running_style==2&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26565,7 +26924,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100601121": {
 		"alternatives": [
@@ -26594,14 +26959,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26609,16 +26977,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100602111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "running_style==2&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26626,21 +27001,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100602211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&is_finalcorner==1&corner!=0&lane_type==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26648,21 +27032,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100701111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&is_move_lane==1@running_style==4&is_move_lane==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 100000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26670,21 +27064,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			402,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"100701211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&slope==2&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26692,16 +27095,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100702111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&is_finalcorner==1&corner!=0&lane_type==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26709,16 +27120,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100702211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26726,7 +27145,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100702221": {
 		"alternatives": [
@@ -26806,14 +27231,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&corner==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26821,16 +27249,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_random==2&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -26838,26 +27274,36 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100802111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 250,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26865,16 +27311,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"100802211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
-				"condition": "running_style==3&is_last_straight==1&order>=2&distance_diff_top<=10",
+				"condition": "running_style==3&is_finalcorner==1&corner==0&order>=2&distance_diff_top<=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26882,21 +27336,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"100901111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26904,21 +27367,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100901211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26926,16 +27399,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100902111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "running_style==1&slope==1&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -26943,7 +27425,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"100902121": {
 		"alternatives": [
@@ -26978,10 +27465,12 @@
 		"alternatives": [
 			{
 				"baseDuration": 24000,
-				"condition": "running_style==1&is_last_straight==1&order==1&bashin_diff_behind<=1",
+				"condition": "running_style==1&is_finalcorner==1&corner==0&order==1&bashin_diff_behind<=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -26989,16 +27478,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101001111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27006,16 +27503,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101001211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_laterhalf_random==0&accumulatetime>=5&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27023,16 +27528,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			301,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101002111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_laterhalf_random==0&accumulatetime>=5&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27040,21 +27553,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			301,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101002211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==2&phase_firsthalf_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -27062,16 +27584,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"101101111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27079,21 +27610,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101101211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==3&phase_firsthalf_random==2&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -27101,21 +27641,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"101102111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27123,21 +27673,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101102211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_random==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27145,7 +27705,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101103111": {
 		"alternatives": [
@@ -27203,14 +27770,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&is_finalcorner==1&corner!=0&is_overtake==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -27218,7 +27788,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101201121": {
 		"alternatives": [
@@ -27242,9 +27819,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&phase_firsthalf_random==3&is_lastspurt==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27252,7 +27831,13 @@
 				"precondition": "phase>=2&distance_diff_rate>=50"
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101202111": {
 		"alternatives": [
@@ -27315,9 +27900,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27325,21 +27912,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101301211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27347,21 +27943,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101302111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27369,16 +27975,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101302211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27386,16 +28001,22 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101303111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&phase_laterhalf_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27403,16 +28024,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101303211": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "is_badstart==0&running_style==2&distance_type==4&phase_firsthalf_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 950,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27420,21 +28049,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			204,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101401111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase_random==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 150000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27442,21 +28081,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			301,
+			401,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"101401211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27464,16 +28113,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101402111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_random==2&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -27481,7 +28139,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101402121": {
 		"alternatives": [
@@ -27505,9 +28169,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27515,16 +28181,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101501111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&is_finalcorner_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27532,16 +28206,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101501211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27549,16 +28231,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101502111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "corner_random==1@corner_random==2@corner_random==3@corner_random==4",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27566,7 +28256,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101502121": {
 		"alternatives": [
@@ -27595,9 +28289,11 @@
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==4&phase_laterhalf_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27605,16 +28301,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101601111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27622,16 +28326,22 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101601211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "is_lastspurt==1&phase_firsthalf_random==3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27639,16 +28349,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101602111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&distance_rate>=50&is_overtake==1@running_style==3&distance_rate>=50&is_overtake==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27656,16 +28373,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			103,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101602211": {
 		"alternatives": [
 			{
 				"baseDuration": 12000,
 				"condition": "distance_type==4&running_style==2&phase==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -27673,16 +28398,25 @@
 				"precondition": "distance_diff_top<=10&distance_rate>=60&phase==1"
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			204,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101701111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -27690,16 +28424,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101701211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27707,16 +28449,22 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101702111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27724,21 +28472,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101702211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "season==3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -27746,16 +28503,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			603
+		],
+		"wisdomCheck": 0
 	},
 	"101801111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&phase_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27763,21 +28528,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -27785,16 +28559,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101802111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -27802,21 +28583,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"101802211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -27824,7 +28613,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"101802221": {
 		"alternatives": [
@@ -27865,14 +28658,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "near_count>=3&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27880,21 +28676,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101901211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "ground_type==2&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -27902,7 +28706,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"101901221": {
 		"alternatives": [
@@ -27938,14 +28748,17 @@
 			{
 				"baseDuration": 18000,
 				"condition": "phase==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27953,7 +28766,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"101902121": {
 		"alternatives": [
@@ -27977,14 +28796,17 @@
 			{
 				"baseDuration": 24000,
 				"condition": "ground_type==2&phase_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -27992,16 +28814,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"102001111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&phase_random==1&bashin_diff_behind>=1&order==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28009,7 +28840,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102001121": {
 		"alternatives": [
@@ -28033,9 +28870,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==1&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28043,21 +28882,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102002111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28065,7 +28913,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102002121": {
 		"alternatives": [
@@ -28089,14 +28944,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&phase<=1&change_order_onetime>0&accumulatetime>=5@running_style==1&phase<=1&blocked_side_continuetime>=2&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28104,16 +28962,26 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102101111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "running_style==3&phase_random==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28121,7 +28989,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102101121": {
 		"alternatives": [
@@ -28150,9 +29024,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "activate_count_middle>=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28160,16 +29036,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102102111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28177,16 +29060,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102102211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "phase==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28194,7 +29085,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102102221": {
 		"alternatives": [
@@ -28218,17 +29114,32 @@
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==2&is_finalcorner_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
-						"modifier": 4500,
+						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
+					},
+					{
+						"modifier": 150,
+						"scaling": 1,
+						"target": 1,
+						"type": 9
 					}
 				],
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102201121": {
 		"alternatives": [
@@ -28252,9 +29163,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -28262,16 +29175,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102202111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28279,21 +29199,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102202211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==2&phase_firsthalf_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -28301,7 +29230,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"102202221": {
 		"alternatives": [
@@ -28337,9 +29273,11 @@
 			{
 				"baseDuration": 0,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28347,16 +29285,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102301211": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "distance_type==4&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28364,16 +29310,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102302111": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "distance_type==4&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28381,16 +29335,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102302211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "is_lastspurt==1&phase_firsthalf_random==3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28398,7 +29359,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102303111": {
 		"alternatives": [
@@ -28456,9 +29422,11 @@
 			{
 				"baseDuration": 0,
 				"condition": "phase==1&corner==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28466,26 +29434,35 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102401211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 250,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28493,21 +29470,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102402111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase==1&blocked_front_continuetime>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -300,
+						"scaling": 1,
 						"target": 9,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28515,16 +29501,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"102402211": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "corner_random==1@corner_random==2@corner_random==3@corner_random==4",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28532,7 +29527,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102403111": {
 		"alternatives": [
@@ -28602,14 +29601,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_random==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28617,26 +29619,37 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102501211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1&order>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -100,
+						"scaling": 1,
 						"target": 9,
 						"type": 9
 					},
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28644,7 +29657,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"102502111": {
 		"alternatives": [
@@ -28697,9 +29717,11 @@
 			{
 				"baseDuration": 12000,
 				"condition": "running_style==1&phase==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -28707,21 +29729,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102601211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase_random==1&order<=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28729,21 +29760,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102602111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -28751,7 +29792,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102602121": {
 		"alternatives": [
@@ -28775,14 +29823,17 @@
 			{
 				"baseDuration": -1,
 				"condition": "always==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 10
 					},
 					{
 						"modifier": 100000,
+						"scaling": 1,
 						"target": 1,
 						"type": 32
 					}
@@ -28790,16 +29841,28 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			401,
+			402,
+			403,
+			404,
+			405,
+			407
+		],
+		"wisdomCheck": 1
 	},
 	"102701111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28807,16 +29870,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102701211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28824,16 +29895,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102702111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -28841,16 +29920,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102702211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28858,7 +29944,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"102702221": {
 		"alternatives": [
@@ -28882,19 +29972,23 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==1&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28902,21 +29996,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			302,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102801211": {
 		"alternatives": [
 			{
-				"baseDuration": 40000,
-				"condition": "running_style==2&phase_laterhalf_random==1",
+				"baseDuration": 30000,
+				"condition": "running_style==2&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
-						"modifier": 350,
+						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
-						"modifier": 2500,
+						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -28924,7 +30028,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"102801221": {
 		"alternatives": [
@@ -28999,14 +30110,17 @@
 			{
 				"baseDuration": 40000,
 				"condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 250,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					}
@@ -29014,16 +30128,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102901211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -29031,7 +30152,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"102901221": {
 		"alternatives": [
@@ -29135,14 +30261,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -29150,21 +30279,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103001211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29172,21 +30309,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103002111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29194,21 +30341,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103002211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&order_rate<=50&temptation_opponent_count_behind>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -300,
+						"scaling": 1,
 						"target": 20,
 						"type": 9
 					},
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29216,7 +30373,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"103003111": {
 		"alternatives": [
@@ -29267,14 +30430,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&slope==1&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29282,21 +30448,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103101211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_random==1&order<=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": -1500,
+						"scaling": 1,
 						"target": 10,
 						"type": 21
 					}
@@ -29304,21 +30479,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"103102111": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "always==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 10
 					},
 					{
 						"modifier": 100000,
+						"scaling": 1,
 						"target": 1,
 						"type": 32
 					}
@@ -29326,21 +30511,34 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			401,
+			402,
+			403,
+			404,
+			405,
+			407
+		],
+		"wisdomCheck": 1
 	},
 	"103102211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==1&all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -29348,7 +30546,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103103111": {
 		"alternatives": [
@@ -29406,9 +30610,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29416,21 +30622,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103201211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29438,7 +30653,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103202111": {
 		"alternatives": [
@@ -29559,14 +30781,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&infront_near_lane_time>=1&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29574,16 +30799,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103301211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&phase_firsthalf_random==3&is_lastspurt==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29591,7 +30824,13 @@
 				"precondition": "phase>=2&distance_diff_rate>=50"
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103302111": {
 		"alternatives": [
@@ -29656,9 +30895,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "activate_count_middle>=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29666,21 +30907,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103401211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "ground_type==2&phase_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29688,7 +30937,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"103401221": {
 		"alternatives": [
@@ -29717,9 +30973,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&is_finalcorner==1&corner!=0&lane_type==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29727,21 +30985,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103402211": {
 		"alternatives": [
 			{
 				"baseDuration": 9000,
 				"condition": "running_style==4&is_lastspurt==1&corner==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -29749,7 +31016,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"103402221": {
 		"alternatives": [
@@ -29785,14 +31059,17 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29800,21 +31077,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103501211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "running_style==3&phase_random==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -29822,16 +31108,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103502111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&up_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29839,16 +31134,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103502211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
-				"condition": "distance_type==3&is_last_straight==1&phase>=2&order_rate>=20&order_rate<=60",
+				"condition": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -29856,7 +31158,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103503111": {
 		"alternatives": [
@@ -29909,14 +31217,17 @@
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -29924,21 +31235,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"103601211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -29946,7 +31267,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103602111": {
 		"alternatives": [
@@ -30014,14 +31341,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -30029,16 +31359,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103701211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "is_lastspurt==1&phase_firsthalf_random==3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30046,16 +31383,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103702111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -30063,7 +31407,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103702121": {
 		"alternatives": [
@@ -30087,9 +31437,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30097,7 +31449,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"103703111": {
 		"alternatives": [
@@ -30170,14 +31527,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -50000,
+						"scaling": 1,
 						"target": 10,
 						"type": 8
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -30185,21 +31545,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			403,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"103801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&phase_random==0&order_rate<=50&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -2500,
+						"scaling": 1,
 						"target": 10,
 						"type": 21
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30207,21 +31577,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			301,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"103802111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&phase_random==0&order_rate<=50&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -2500,
+						"scaling": 1,
 						"target": 10,
 						"type": 21
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30229,7 +31609,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			301,
+			401,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"103802121": {
 		"alternatives": [
@@ -30253,14 +31640,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -30268,21 +31658,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"103901111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 250,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					}
@@ -30290,21 +31690,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103901211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -30312,7 +31720,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"103902111": {
 		"alternatives": [
@@ -30387,19 +31802,23 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_laterhalf_random==0&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": -2000,
+						"scaling": 1,
 						"target": 9,
 						"type": 21
 					},
 					{
 						"modifier": 2500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30407,21 +31826,32 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			301,
+			401,
+			402,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"104001211": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==3&phase_firsthalf_random==2&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -30429,7 +31859,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"104001221": {
 		"alternatives": [
@@ -30465,14 +31902,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==2&phase_random==0&order_rate>50&accumulatetime>=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -3000,
+						"scaling": 1,
 						"target": 9,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -30480,21 +31920,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			301,
+			402,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"104002211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_laterhalf_random==0&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30502,7 +31952,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104003111": {
 		"alternatives": [
@@ -30572,14 +32029,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30587,16 +32047,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"104101211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&phase==1&bashin_diff_behind>=3&order==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30604,7 +32073,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"104102111": {
 		"alternatives": [
@@ -30645,14 +32120,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==1&straight_random==1@distance_type==2&straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -30660,16 +32138,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			202,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"104201211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&is_overtake==1&accumulatetime>=5@distance_type==1&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30677,7 +32164,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			202,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"104202111": {
 		"alternatives": [
@@ -30752,9 +32245,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "ground_type==2&phase_random==3&order_rate<=50&is_lastspurt==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30762,21 +32257,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			401,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"104301211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "ground_type==2&ground_condition==3@ground_type==2&ground_condition==4",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -30784,7 +32288,15 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			502,
+			601,
+			610
+		],
+		"wisdomCheck": 0
 	},
 	"104301221": {
 		"alternatives": [
@@ -30835,14 +32347,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&slope==2&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -30850,21 +32365,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104401211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&phase_random==2&order>=2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -2500,
+						"scaling": 1,
 						"target": 4,
 						"type": 21
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -30872,7 +32396,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			403,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"104401221": {
 		"alternatives": [
@@ -31003,9 +32534,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&phase_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -31013,16 +32546,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"104501211": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "corner_random==1@corner_random==2@corner_random==3@corner_random==4",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31030,21 +32571,28 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104502111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31052,21 +32600,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104502211": {
 		"alternatives": [
 			{
 				"baseDuration": 0,
 				"condition": "distance_type==3&phase==1&blocked_front_continuetime>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -300,
+						"scaling": 1,
 						"target": 9,
 						"type": 9
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31074,7 +32630,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			302,
+			402,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"104503111": {
 		"alternatives": [
@@ -31115,9 +32678,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "phase_random==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 450,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					}
@@ -31125,7 +32690,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"104601121": {
 		"alternatives": [
@@ -31149,14 +32719,17 @@
 			{
 				"baseDuration": 24000,
 				"condition": "ground_type==2&phase==1&blocked_side_continuetime>=2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31164,21 +32737,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"104602111": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "ground_type==2&phase==1&blocked_side_continuetime>=2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31186,7 +32769,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"104602121": {
 		"alternatives": [
@@ -31210,9 +32800,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "ground_type==2&phase_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -31220,7 +32812,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			403,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"104603111": {
 		"alternatives": [
@@ -31283,9 +32881,11 @@
 			{
 				"baseDuration": 0,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31293,7 +32893,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104701121": {
 		"alternatives": [
@@ -31322,9 +32928,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&all_corner_random==1@distance_type==4&all_corner_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -31332,7 +32940,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			204,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"104702111": {
 		"alternatives": [
@@ -31378,14 +32992,17 @@
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==3&phase_firsthalf_random==2@running_style==2&phase_firsthalf_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31393,21 +33010,32 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			103,
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"104801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1@running_style==3&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -31415,7 +33043,15 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			103,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"104802111": {
 		"alternatives": [
@@ -31577,14 +33213,17 @@
 			{
 				"baseDuration": 18000,
 				"condition": "distance_rate_after_random==50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": -10000,
+						"scaling": 8,
 						"target": 1,
 						"type": 9
 					}
@@ -31592,26 +33231,34 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"104901211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "popularity<=3&random_lot==30",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					},
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 4
 					}
@@ -31621,19 +33268,23 @@
 			{
 				"baseDuration": -1,
 				"condition": "popularity>=4&random_lot==60",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					},
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 4
 					}
@@ -31641,7 +33292,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			404,
+			611
+		],
+		"wisdomCheck": 0
 	},
 	"104902111": {
 		"alternatives": [
@@ -31711,14 +33369,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==4&phase_random==1&distance_diff_rate>=75",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -31726,21 +33387,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"105001211": {
 		"alternatives": [
 			{
 				"baseDuration": 9000,
 				"condition": "running_style==4&is_lastspurt==1&corner==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -31748,21 +33419,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"105002111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
-				"condition": "phase_random==1&running_style==4&order_rate>=50",
+				"condition": "phase_random==1&running_style==4&order_rate>=75",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					}
@@ -31770,16 +33451,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			302,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105002211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -31787,7 +33477,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105003111": {
 		"alternatives": [
@@ -31828,14 +33524,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -31843,7 +33542,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"105101121": {
 		"alternatives": [
@@ -31867,9 +33571,11 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&down_slope_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -31877,7 +33583,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105102111": {
 		"alternatives": [
@@ -31950,14 +33661,17 @@
 			{
 				"baseDuration": 20000,
 				"condition": "phase<=1&accumulatetime>=5&blocked_front_continuetime>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					}
@@ -31965,21 +33679,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			302,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105201211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&change_order_onetime>0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -31987,21 +33711,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"105202111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "phase_random==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 450,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32009,7 +33742,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			301,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105202121": {
 		"alternatives": [
@@ -32038,14 +33777,17 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32053,21 +33795,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105301111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32075,7 +33826,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105301121": {
 		"alternatives": [
@@ -32099,14 +33857,17 @@
 			{
 				"baseDuration": 18000,
 				"condition": "distance_type==2&is_finalcorner_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32114,7 +33875,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105302111": {
 		"alternatives": [
@@ -32364,9 +34132,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32374,26 +34144,36 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"105601211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "post_number==7",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 2
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -32401,21 +34181,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402,
+			403,
+			609
+		],
+		"wisdomCheck": 1
 	},
 	"105602111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&phase==2&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32423,16 +34213,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105602211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&is_finalcorner==1&corner!=0&lane_type==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32440,16 +34239,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"105701111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&corner_random==3&order_rate>=50@distance_type==4&corner_random==3&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -32457,21 +34264,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			204,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105701211": {
 		"alternatives": [
 			{
 				"baseDuration": 9000,
 				"condition": "running_style==4&is_lastspurt==1&corner==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 50000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					}
@@ -32479,7 +34295,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			104,
+			303,
+			403,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"105702111": {
 		"alternatives": [
@@ -32544,9 +34367,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&is_finalcorner_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32554,21 +34379,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"105801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&change_order_onetime>0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32576,21 +34410,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"105802111": {
 		"alternatives": [
 			{
 				"baseDuration": 18000,
 				"condition": "running_style==2&phase_firsthalf_random==2&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -32598,7 +34441,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105802121": {
 		"alternatives": [
@@ -32634,14 +34484,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "corner_random==1@corner_random==2@corner_random==3@corner_random==4",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32649,21 +34502,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"105901111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_random==2&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -300,
+						"scaling": 1,
 						"target": 4,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 22
 					}
@@ -32671,7 +34532,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			403,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"105901121": {
 		"alternatives": [
@@ -32695,19 +34563,23 @@
 			{
 				"baseDuration": -1,
 				"condition": "track_id==10008",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 2
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 5
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					}
@@ -32715,21 +34587,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			402,
+			405,
+			604
+		],
+		"wisdomCheck": 0
 	},
 	"105902111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&distance_rate_after_random==50&order_rate>=30&order_rate<=80",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32737,7 +34619,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"105902121": {
 		"alternatives": [
@@ -32761,9 +34649,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32771,16 +34661,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106001111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase>=2&blocked_front_continuetime>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32788,16 +34686,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106001211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32805,16 +34711,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106002111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==3&phase_random==2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32822,26 +34736,36 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106002211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 250,
+						"scaling": 1,
 						"target": 1,
 						"type": 28
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -32849,7 +34773,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106003111": {
 		"alternatives": [
@@ -32912,14 +34842,17 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==1&phase_random==2&order_rate>50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -32927,21 +34860,31 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106101211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 150000,
+						"scaling": 1,
 						"target": 1,
 						"type": 8
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32949,16 +34892,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			302,
+			401,
+			405
+		],
+		"wisdomCheck": 1
 	},
 	"106102111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -32966,21 +34918,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106102211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "season==1@season==5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -32988,7 +34949,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			603
+		],
+		"wisdomCheck": 0
 	},
 	"106103111": {
 		"alternatives": [
@@ -33046,14 +35013,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "phase==1&is_surrounded==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33061,26 +35031,36 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"106201211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase==2&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -33088,7 +35068,15 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			303,
+			401,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106202111": {
 		"alternatives": [
@@ -33197,9 +35185,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "behind_near_lane_time>=3&accumulatetime>=10",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33207,16 +35197,22 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106401211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==4&phase_random==1&bashin_diff_behind>=1&order==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33224,7 +35220,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106401221": {
 		"alternatives": [
@@ -33304,9 +35306,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33314,16 +35318,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106501211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&phase_laterhalf_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33331,7 +35343,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106502111": {
 		"alternatives": [
@@ -33372,14 +35390,17 @@
 			{
 				"baseDuration": 27000,
 				"condition": "phase_firsthalf_random==1&running_style==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": -400,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -33387,16 +35408,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106601211": {
 		"alternatives": [
 			{
 				"baseDuration": 12000,
 				"condition": "running_style==1&phase==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -33404,21 +35433,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106701111": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==3&phase_laterhalf_random==0&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33426,7 +35464,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"106701121": {
 		"alternatives": [
@@ -33455,14 +35500,17 @@
 			{
 				"baseDuration": -1,
 				"condition": "rotation==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -33470,21 +35518,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			608
+		],
+		"wisdomCheck": 0
 	},
 	"106702111": {
 		"alternatives": [
 			{
 				"baseDuration": 15000,
 				"condition": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": -50,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -33492,26 +35549,37 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			204,
+			303,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106702211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&phase_random==1&order>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": -100,
+						"scaling": 1,
 						"target": 9,
 						"type": 9
 					},
 					{
 						"modifier": 350,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33519,7 +35587,15 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			401,
+			402,
+			406
+		],
+		"wisdomCheck": 1
 	},
 	"106703111": {
 		"alternatives": [
@@ -33572,9 +35648,11 @@
 			{
 				"baseDuration": 12000,
 				"condition": "running_style==1&phase==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -33582,16 +35660,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106801211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==4&straight_random==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33599,16 +35685,23 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106802111": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==1&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33616,16 +35709,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106802211": {
 		"alternatives": [
 			{
 				"baseDuration": 12000,
 				"condition": "running_style==1&phase==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 5000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -33633,7 +35734,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"106803111": {
 		"alternatives": [
@@ -33698,9 +35805,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&is_finalcorner_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33708,7 +35817,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"106901121": {
 		"alternatives": [
@@ -33732,14 +35847,17 @@
 			{
 				"baseDuration": -1,
 				"condition": "season==1@season==5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					},
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 3
 					}
@@ -33747,7 +35865,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			403,
+			603
+		],
+		"wisdomCheck": 0
 	},
 	"106902111": {
 		"alternatives": [
@@ -33922,14 +36046,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33937,16 +36064,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"107101211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
-				"condition": "distance_type==3&is_last_straight==1&phase>=2&order_rate>=20&order_rate<=60",
+				"condition": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -33954,7 +36090,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"107102111": {
 		"alternatives": [
@@ -34027,9 +36169,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "phase==1&change_order_onetime<0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -34037,21 +36181,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"107201211": {
 		"alternatives": [
 			{
 				"baseDuration": 30000,
 				"condition": "distance_type==3&is_finalcorner==1&overtake_target_time>=2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 1000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -34059,7 +36211,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			303,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"107201221": {
 		"alternatives": [
@@ -34180,9 +36339,11 @@
 			{
 				"baseDuration": 0,
 				"condition": "phase==1&change_order_onetime>0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 750,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -34190,21 +36351,29 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"107401211": {
 		"alternatives": [
 			{
 				"baseDuration": 12000,
 				"condition": "distance_type==4&phase_firsthalf_random==1&order_rate>=40&order_rate<=80",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 950,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": -1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 21
 					}
@@ -34212,7 +36381,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			204,
+			302,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"107402111": {
 		"alternatives": [
@@ -34418,9 +36593,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&phase_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -34428,16 +36605,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"107801211": {
 		"alternatives": [
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==2&order>=2&distance_diff_top<=5&distance_rate>=60&phase==1",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -34445,7 +36630,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"107801221": {
 		"alternatives": [
@@ -35144,9 +37335,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "running_style==1&phase==0",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -35154,21 +37347,30 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			101,
+			301,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"108701211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==1&phase_laterhalf_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 2000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					}
@@ -35176,7 +37378,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			201,
+			302,
+			401,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"108702111": {
 		"alternatives": [
@@ -35999,9 +38208,11 @@
 			{
 				"baseDuration": 24000,
 				"condition": "ground_type==2&phase_laterhalf_random==1&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -36009,16 +38220,24 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"109801211": {
 		"alternatives": [
 			{
 				"baseDuration": -1,
 				"condition": "ground_type==2&base_power>=1200",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 1000000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					}
@@ -36028,9 +38247,11 @@
 			{
 				"baseDuration": -1,
 				"condition": "ground_type==2&base_power>=1000&base_power<1200",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 800000,
+						"scaling": 1,
 						"target": 1,
 						"type": 1
 					}
@@ -36038,7 +38259,14 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			502,
+			610,
+			614
+		],
+		"wisdomCheck": 0
 	},
 	"109802111": {
 		"alternatives": [
@@ -36101,14 +38329,17 @@
 			{
 				"baseDuration": 30000,
 				"condition": "running_style==2&phase_laterhalf_random==0&order_rate<=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 550,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					},
 					{
 						"modifier": 1500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -36116,16 +38347,25 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			102,
+			301,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"109901211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "ground_type==2&phase==1&blocked_side_continuetime>=2",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -36133,7 +38373,13 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			302,
+			401,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"109901221": {
 		"alternatives": [
@@ -36227,9 +38473,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "distance_type==2&is_overtake==1&accumulatetime>=5",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -36237,7 +38485,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			202,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"110001121": {
 		"alternatives": [
@@ -36266,9 +38519,11 @@
 			{
 				"baseDuration": 40000,
 				"condition": "ground_type==2&accumulatetime>=5&infront_near_lane_time>=3",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -36276,7 +38531,12 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			401,
+			502
+		],
+		"wisdomCheck": 1
 	},
 	"110002111": {
 		"alternatives": [

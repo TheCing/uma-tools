@@ -2,8 +2,8 @@
 # main simulator only. Every sub-app sends visitors to the notice at /retired/.
 # 302, not 301, so a future change isn't stuck in browser caches.
 # Rules match top to bottom: keep the simulator's own aliases ABOVE the /umalator-global
-# catch-all. Pages Functions run before this file (see functions/), so /canva and
-# /events are also handled there.
+# catch-all. The site has no Pages Functions (removed 2026-12-02), so these rules
+# handle every path, /canva and /events included.
 
 # Asset prefix the simulator uses for icons/fonts.
 /uma-tools/* /:splat 200
