@@ -1,9 +1,9 @@
 {
 	"_comment": "What the last tools/ingest-master-mdb.mjs run saw in the Global master.mdb. Baseline for the next run (count-drop guard, new IDs in the summary).",
-	"sha256": "aba17cf8b10b6cee6cca27227a2c318401a7d7e54a1f6d49cce10607ec6a2218",
+	"sha256": "7a70f401a0f8398d7a2a270c60d2f57dfee3a84d7ea4fac20d55853063c4f051",
 	"steamBuildId": "26751711",
-	"sourceMtime": "2026-12-01T08:38:36Z",
-	"stagedAt": "2026-12-01T08:39:37Z",
+	"sourceMtime": "2026-12-02T08:15:46Z",
+	"stagedAt": "2026-12-02T08:16:47Z",
 	"skillCount": 1007,
 	"outfitCount": 120,
 	"tableCount": 416,
