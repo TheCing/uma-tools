@@ -25,7 +25,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | **Events** | [/events](https://umalator.app/events) | Upcoming race tracker with gacha banners |
 | **Team Trials planner** | [/team-trials](https://umalator.app/team-trials) | Team Stadium lineup planner (5 teams × 3 runners) |
 | **Release timeline** | [/release-timeline](https://umalator.app/release-timeline) | JP support card + uma release timeline browser |
-| **Canva guides** | [canva.umalator.app](https://canva.umalator.app/) | Dynamic Canva guide registry by numbered slug (e.g. `/14-yasuda`) on its own subdomain. Routing + registry in `functions/[[catchall]].ts`. |
+| **Canva guides** | [canva.umalator.app](https://canva.umalator.app/) | Dynamic Canva guide registry by numbered slug (e.g. `/14-yasuda`). Registry in `canva-embeds.json`, static pages from `tools/gen-canva-static.mjs`. |
 
 ### Project Structure
 
@@ -808,7 +808,7 @@ V1 uses manual version query parameters for cache busting. When deploying signif
 - `umalator.app` (primary)
 - `dev.umalator.app` (dev branch)
 - `canva.umalator.app` (Canva guides — see below)
-- `www.umalator.app` (301s to apex via the Pages Function)
+- `www.umalator.app` (the deleted Pages Function used to 301 it to the apex)
 
 ### Branch Deployment
 
@@ -829,18 +829,12 @@ Community guides are Canva embeds addressed by a numbered slug, reachable at bot
 
 **Registry lives in `canva-embeds.json`** (single source of truth, repo root).
 
-**`umalator.app/canva/<slug>` is served by STATIC pages**, not the Function. Cloudflare
-Pages Functions are not currently executing on the production project (the
-`functions/[[catchall]].ts` canva routing — and the events OG function, and the
-`www`→apex redirect — never run in prod; everything falls through to static). So
-`tools/gen-canva-static.mjs` reads `canva-embeds.json` and writes static
-`canva/<slug>/index.html` wrapper pages (+ `canva/index.html` = newest) on every build
-(wired into `build-all.sh`). These are plain static assets and always serve. The
-`functions/[[catchall]].ts` still reads the same `canva-embeds.json` and would serve the
-`canva.umalator.app` subdomain (and number-only slugs) **if/when Functions are revived**
-— that requires a Cloudflare dashboard fix (Functions enablement / compatibility date),
-not a repo change. The subdomain + number-slug `/14`→`/14-yasuda` redirects are currently
-inactive in prod as a result.
+**`umalator.app/canva/<slug>` is served by STATIC pages.** `tools/gen-canva-static.mjs`
+reads `canva-embeds.json` and writes static `canva/<slug>/index.html` wrapper pages
+(+ `canva/index.html` = newest). The site has no Pages Functions any more (deleted
+2026-12-02: the catch-all Function ran on every request and used up the free Workers
+quota), so the `canva.umalator.app` subdomain routing and number-only slug redirects
+are gone. Since the 2026-11 retirement `_redirects` also sends `/canva/*` to `/retired/`.
 
 **To add a guide:** add one entry to `canva-embeds.json`:
 

@@ -2,17 +2,15 @@
 /**
  * Generate STATIC Canva guide pages from the canva-embeds.json registry.
  *
- * Why static? Cloudflare Pages Functions are not currently executing on the
- * production project (the [[catchall]] canva routing never runs in prod — see the
- * Canva section in CLAUDE.md). Static HTML files are always served, so this
- * guarantees umalator.app/canva/<slug> works regardless of Functions.
+ * Why static? The site has no Pages Functions (removed 2026-12-02 to stay inside
+ * the free Workers quota), so umalator.app/canva/<slug> can only be plain static
+ * HTML. See the Canva section in CLAUDE.md.
  *
  * Writes (at the repo root, which is the Pages build output dir):
  *   canva/<slug>/index.html   — the embed wrapper for each guide
  *   canva/index.html          — the newest guide (so bare /canva works)
  *
- * Run by build-all.sh on every deploy. Single source of truth: canva-embeds.json
- * (the [[catchall]] Function reads the same file).
+ * Single source of truth: canva-embeds.json.
  */
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
