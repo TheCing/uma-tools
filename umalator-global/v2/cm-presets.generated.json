@@ -267,13 +267,13 @@
     "id": 23,
     "type": 0,
     "name": "Pisces Cup",
-    "date": "2026-12-06",
+    "date": "2026-12-14",
     "courseId": 10504,
     "season": 1,
     "ground": 1,
     "weather": 1,
     "time": 2,
-    "confirmed": false
+    "confirmed": true
   },
   {
     "id": 24,
