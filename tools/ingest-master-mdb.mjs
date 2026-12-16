@@ -17,7 +17,7 @@
  *   skill_data.json          merge: Global-live definitions refreshed/added, JP-only entries untouched
  *   skill_meta.json          merge: groupId/iconId/baseCost/order for Global skills
  *   skillnames.json          official names; aliases and "(obsolete)" markers kept
- *   umas.json                Global character names and outfit epithets
+ *   umas.json                Global character names and outfit epithets; adds new trainable outfits
  *   global-live-skills.json  union of the previous list and the DB's skill IDs
  *   not-in-game.json         regenerated against the DB (same logic as build.mjs)
  *   v2/cm-presets.generated.json  only when the JP DB is available (same logic as build.mjs)
@@ -42,7 +42,7 @@ import { MasterDb } from './lib/master-db.mjs';
 import { readJsonFile, writeJsonFile } from './lib/json-file.mjs';
 import { GuardError, mergeSkillData, applyOfficialName, assertNamesKept } from './lib/skill-data-rules.mjs';
 import { checkSchema, readGlobalMaster, readCmDates } from './lib/global-master.mjs';
-import { computeNotInGame, syncUmaNames, readJpCmConditions, computeCMPresets, resolveJpDb } from './lib/global-data-sync.mjs';
+import { computeNotInGame, syncUmaNames, addNewUmas, readJpCmConditions, computeCMPresets, resolveJpDb } from './lib/global-data-sync.mjs';
 
 // Paths that end up in the PR body: show the home directory as ~ so the account name never leaks.
 const HOME = homedir();
@@ -191,6 +191,9 @@ function main() {
 	// ---- 5. umas.json names (same function build.mjs uses)
 	const umas = structuredClone(files.umas.data);
 	const umaChanges = syncUmaNames(umas, {epithets: g.epithets, charaNames: g.charaNames});
+	// New Global outfits that were never fast-forwarded from JP: add them, or they are unpickable.
+	const umaAdds = addNewUmas(umas, {playableOutfits: g.playableOutfits, epithets: g.epithets, charaNames: g.charaNames});
+	for (const s of umaAdds.skipped) warnings.push(`umas.json: trainable outfit not added: ${s}`);
 
 	// ---- 6. not-in-game.json (same function build.mjs uses)
 	const notInGame = computeNotInGame({skillData, umas, liveSkillIds: new Set(liveIds), outfitIds: dbOutfits});
@@ -273,8 +276,9 @@ function main() {
 		...(skillMerge.added.length ? [`  - added: ${skillMerge.added.map(id => id + ' ' + skillName(id)).join('; ')}`] : []),
 		`- skill_meta.json: ${metaUpdated.length} updated, ${metaAdded.length} added` + (metaUpdated.length + metaAdded.length ? ` (${[...metaUpdated, ...metaAdded].join(', ')})` : ''),
 		`- skillnames.json: ${renamed.length} renamed, ${namesAdded.length} added` + (namesAdded.length ? ` (${namesAdded.join(', ')})` : ''),
-		`- umas.json: ${umaChanges.length} name/epithet change(s)`,
+		`- umas.json: ${umaChanges.length} name/epithet change(s), ${umaAdds.added.length} outfit(s) added`,
 		...umaChanges.map(c => '  - ' + c),
+		...umaAdds.added.map(c => '  - added: ' + c),
 		`- global-live-skills.json: ${prevLive.length} -> ${liveIds.length} IDs`,
 		`- not-in-game.json: ${files.notInGame.data.skills.length} -> ${notInGame.skills.length} skills, ${files.notInGame.data.outfits.length} -> ${notInGame.outfits.length} outfits`,
 		`- cm-presets: ${cmNote}`,
