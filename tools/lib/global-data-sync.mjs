@@ -63,6 +63,26 @@ export function syncUmaNames(umas, {epithets, charaNames}) {
 	return changes;
 }
 
+/**
+ * Adds trainable Global outfits (playableOutfits: outfitId -> charaId) that umas.json lacks,
+ * creating the character entry when needed, with Global names. Without this, a uma that was
+ * never fast-forwarded from JP never shows up in the picker. Mutates umas; returns
+ * {added: [lines], skipped: [lines]} (skipped = no Global name/epithet to add it with).
+ */
+export function addNewUmas(umas, {playableOutfits, epithets, charaNames}) {
+	const added = [], skipped = [];
+	for (const [outfitId, charaId] of playableOutfits) {
+		if (umas[charaId]?.outfits?.[outfitId] !== undefined) continue;
+		const epithet = epithets.get(outfitId), name = umas[charaId]?.name?.[1] || charaNames.get(charaId);
+		if (!epithet || !name) { skipped.push(`${outfitId} (chara ${charaId}): no Global ${epithet ? 'name' : 'epithet'}`); continue; }
+		const chara = umas[charaId] ??= {name: ['', name], outfits: {}};
+		chara.outfits ??= {};
+		chara.outfits[outfitId] = epithet;
+		added.push(`${outfitId} ${epithet} ${name}`);
+	}
+	return {added, skipped};
+}
+
 // ---------------------------------------------------------------- CM presets
 /**
  * Champions Meeting presets for Global. Global CM N replays JP CM N exactly, so race

@@ -17,7 +17,7 @@ export const REQUIRED_SCHEMA = {
 			...EFF.flatMap(m => ['ability_type_' + n + '_' + m, 'ability_value_usage_' + n + '_' + m,
 				'float_ability_value_' + n + '_' + m, 'target_type_' + n + '_' + m])])],
 	text_data: ['category', 'index', 'text'],
-	card_data: ['id'],
+	card_data: ['id', 'chara_id', 'default_rarity', 'available_skill_set_id'],
 	champions_schedule: ['id', 'start_date'],
 	single_mode_skill_need_point: ['id', 'need_skill_point'],
 	skill_upgrade_description: ['skill_id', 'card_id', 'rank'],
@@ -112,6 +112,11 @@ export function readGlobalMaster(db) {
 		epithets: db.text(5),
 		charaNames: db.text(170),
 		outfitIds: db.ids('card_data'),
+		// Trainable outfits only: card_data also holds story/event variants (default_rarity 0,
+		// no skill set, e.g. 9100101) that must never become selectable umas.
+		playableOutfits: new Map(db.query('SELECT id, chara_id FROM card_data ' +
+			'WHERE default_rarity > 0 AND available_skill_set_id > 0 ORDER BY id')
+			.map(r => [String(r.id), String(r.chara_id)])),
 		cmDates: readCmDates(db),
 		tableCount: db.tables().length
 	};
