@@ -2757,9 +2757,11 @@
 			{
 				"baseDuration": 60000,
 				"condition": "distance_rate>=40&corner==0&slope==2&order_rate>=40&order_rate<=80",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -2769,9 +2771,11 @@
 			{
 				"baseDuration": 50000,
 				"condition": "distance_rate>=40&corner==0&order_rate>=40&order_rate<=80",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -2779,7 +2783,11 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 5
+		"rarity": 5,
+		"tags": [
+			401
+		],
+		"wisdomCheck": 0
 	},
 	"100841": {
 		"alternatives": [
@@ -18575,14 +18583,16 @@
 		],
 		"wisdomCheck": 1
 	},
-	"202562": {
+	"202561": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==4&phase_laterhalf_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
-						"modifier": 1500,
+						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					}
@@ -18590,7 +18600,38 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 1
+		"rarity": 2,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
+	},
+	"202562": {
+		"alternatives": [
+			{
+				"baseDuration": 24000,
+				"condition": "distance_type==4&phase_laterhalf_random==1&order_rate>=50",
+				"durationScaling": 1,
+				"effects": [
+					{
+						"modifier": 1500,
+						"scaling": 1,
+						"target": 1,
+						"type": 27
+					}
+				],
+				"precondition": ""
+			}
+		],
+		"rarity": 1,
+		"tags": [
+			204,
+			302,
+			401
+		],
+		"wisdomCheck": 1
 	},
 	"202571": {
 		"alternatives": [
@@ -22952,6 +22993,43 @@
 		"rarity": 1,
 		"tags": [
 			403
+		],
+		"wisdomCheck": 1
+	},
+	"900831": {
+		"alternatives": [
+			{
+				"baseDuration": 36000,
+				"condition": "distance_rate>=40&corner==0&slope==2&order_rate>=40&order_rate<=80",
+				"durationScaling": 1,
+				"effects": [
+					{
+						"modifier": 1500,
+						"scaling": 1,
+						"target": 1,
+						"type": 27
+					}
+				],
+				"precondition": ""
+			},
+			{
+				"baseDuration": 30000,
+				"condition": "distance_rate>=40&corner==0&order_rate>=40&order_rate<=80",
+				"durationScaling": 1,
+				"effects": [
+					{
+						"modifier": 1500,
+						"scaling": 1,
+						"target": 1,
+						"type": 27
+					}
+				],
+				"precondition": ""
+			}
+		],
+		"rarity": 1,
+		"tags": [
+			401
 		],
 		"wisdomCheck": 1
 	},
@@ -37075,14 +37153,17 @@
 			{
 				"baseDuration": 15000,
 				"condition": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40&track_id==10005",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -37092,14 +37173,17 @@
 			{
 				"baseDuration": 15000,
 				"condition": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 4000,
+						"scaling": 1,
 						"target": 1,
 						"type": 31
 					},
 					{
 						"modifier": -200,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -37107,21 +37191,32 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			103,
+			204,
+			303,
+			402,
+			403
+		],
+		"wisdomCheck": 1
 	},
 	"108301211": {
 		"alternatives": [
 			{
 				"baseDuration": 24000,
 				"condition": "distance_type==3&phase_laterhalf_random==1&order_rate>=50@distance_type==4&phase_laterhalf_random==1&order_rate>=50",
+				"durationScaling": 1,
 				"effects": [
 					{
 						"modifier": 3500,
+						"scaling": 1,
 						"target": 1,
 						"type": 27
 					},
 					{
 						"modifier": 150,
+						"scaling": 1,
 						"target": 1,
 						"type": 9
 					}
@@ -37129,7 +37224,15 @@
 				"precondition": ""
 			}
 		],
-		"rarity": 6
+		"rarity": 6,
+		"tags": [
+			203,
+			204,
+			302,
+			401,
+			402
+		],
+		"wisdomCheck": 1
 	},
 	"108302111": {
 		"alternatives": [
